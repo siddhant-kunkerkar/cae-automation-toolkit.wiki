@@ -9,7 +9,7 @@
 
 ### META
 
-**Vehicle Floor Impact** (Vehicle-Floor-Strength-under-Heavy-Object-Drop-Impact)
+**Vehicle Floor Impact**(Vehicle-Floor-Strength-under-Heavy-Object-Drop-Impact)
 - [Overview]
   - User Guide]
   - How It Works
