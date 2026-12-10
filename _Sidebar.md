@@ -11,6 +11,6 @@
 
 **Vehicle Floor Impact**
 - [Overview](Vehicle-Floor-Strength-under-Heavy-Object-Drop-Impact)
-  - [User Guide](User-Guide)
-  - [How It Works](How-It-Works)
-  - [Troubleshooting](Troubleshooting)
+  - User Guide]
+  - How It Works
+  - Troubleshooting
